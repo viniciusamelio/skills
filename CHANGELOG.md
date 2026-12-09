@@ -1,5 +1,17 @@
 # viniciusamelio-skills
 
+## 0.6.0
+
+### Minor Changes
+
+- [#12](https://github.com/viniciusamelio/skills/pull/12) [`cfb6c93`](https://github.com/viniciusamelio/skills/commit/cfb6c93fd3fdf8a44731a3e439b9dcf8a3b33d89) Thanks [@viniciusamelio](https://github.com/viniciusamelio)! - Add the `idiomatic-code` skill, which detects a project's languages, versions, frameworks, tooling, and conventions, reuses installed language and framework skills, and writes or reviews code that is idiomatic for the project, then the framework, then the language. Its references state the version each section was verified through; when the project is newer, or a stack is not covered, the skill learns the current idiom from the toolchain, the installed package docs, and release notes, and saves it as notes for later sessions.
+
+- [#12](https://github.com/viniciusamelio/skills/pull/12) [`cfb6c93`](https://github.com/viniciusamelio/skills/commit/cfb6c93fd3fdf8a44731a3e439b9dcf8a3b33d89) Thanks [@viniciusamelio](https://github.com/viniciusamelio)! - Add the `tdd` skill for contract-first Red-Green-Refactor development across unit, component, integration, E2E, and golden tests.
+
+### Patch Changes
+
+- [#10](https://github.com/viniciusamelio/skills/pull/10) [`3fac870`](https://github.com/viniciusamelio/skills/commit/3fac870ab87bd337658c92303807266be633b0fb) Thanks [@viniciusamelio](https://github.com/viniciusamelio)! - Rework the modular-thinking plan review page so it leads with the decisions the reviewer must make, shows one short row per change, and moves evidence into a collapsed appendix.
+
 ## 0.5.0
 
 ### Minor Changes
