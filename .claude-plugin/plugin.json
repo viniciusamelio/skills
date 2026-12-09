@@ -9,6 +9,7 @@
   "license": "MIT",
   "keywords": ["engineering", "skills", "kaizen", "rfc", "pull-requests"],
   "skills": [
+    "./skills/idiomatic-code",
     "./skills/kaizen",
     "./skills/modular-thinking",
     "./skills/my-voice",
@@ -16,6 +17,7 @@
     "./skills/pr-runtime-evidence",
     "./skills/rfc",
     "./skills/semantic-software-vocabulary",
+    "./skills/tdd",
     "./skills/ui-prototype"
   ]
 }
