@@ -66,6 +66,7 @@ Don't combine local links with a plugin install in the same agent.
 
 ## Skills
 
+- **[idiomatic-code](./skills/idiomatic-code/SKILL.md)**: Write and review code that is idiomatic for the project, its frameworks, and its language, in that order: detects the stack, versions, tooling, and conventions, reuses installed language and framework skills, and falls back to its own version-stamped idiom references, refreshing them when the project is newer and building idiom cards for stacks they do not cover.
 - **[kaizen](./skills/kaizen/SKILL.md)**: Identify, propose, or implement small continuous improvements using mistake prevention, YAGNI, explicit error values, and incremental refactoring.
 - **[modular-thinking](./skills/modular-thinking/SKILL.md)**: Analyze a feature or the whole project through DDD bounded contexts and vertical slices, recommend where new work belongs, or run a test-protected migration toward that structure.
 - **[my-voice](./skills/my-voice/SKILL.md)**: Write in your own voice: `setup` saves samples of your formal or informal writing in `~/.agents/my-voice/`, and `express` drafts a text from them, waits for your approval, and delivers it to Slack, email, a PR, or an issue.
