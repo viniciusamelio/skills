@@ -73,6 +73,7 @@ Don't combine local links with a plugin install in the same agent.
 - **[pr-runtime-evidence](./skills/pr-runtime-evidence/SKILL.md)**: Investigate stored crashes and logs related to code planned for or changed in a PR, connecting them to scoped prevention and regression coverage.
 - **[rfc](./skills/rfc/SKILL.md)**: Draft or revise a PR-scoped RFC, ready for the Issue and pull request descriptions.
 - **[semantic-software-vocabulary](./skills/semantic-software-vocabulary/SKILL.md)**: Name code elements with precise, intention-revealing words from the project's domain, replacing generic names like `_state`, `data`, or `manager`.
+- **[tdd](./skills/tdd/SKILL.md)**: Guide agentic development with contract-first Red-Green-Refactor across unit, component, integration, end-to-end, and golden tests.
 - **[ui-prototype](./skills/ui-prototype/SKILL.md)**: Prototype the front end of a flow as a grayscale mid-fi, then, after approval, refine it into a hi-fi with handoff documentation, in a connected prototyping app or a self-contained HTML file.
 
 ## Rules

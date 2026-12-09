@@ -16,6 +16,7 @@
     "./skills/pr-runtime-evidence",
     "./skills/rfc",
     "./skills/semantic-software-vocabulary",
+    "./skills/tdd",
     "./skills/ui-prototype"
   ]
 }
